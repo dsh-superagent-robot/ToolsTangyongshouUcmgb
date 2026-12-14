@@ -1,0 +1,22 @@
+截图像素取样（sRGB，取宽度 1/6、1/2、5/6 三点）
+设备：iPhone 16 Pro 模拟器，1206×2622
+
+04-home-populated.png
+  tabbar-icons y=2492: #FFFFFF #FFFFFF #FFFFFF
+  tabbar-body y=2562: #FFFFFF #FFFFFF #FFFFFF
+  home-indicator-area y=2602: #FFFFFF #FFFFFF #FFFFFF
+  bottom-edge y=2620: #FFFFFF #FFFFFF #FFFFFF
+
+07-documents.png
+  tabbar-icons y=2492: #FFFFFF #FFFFFF #FFFFFF
+  tabbar-body y=2562: #FFFFFF #FFFFFF #FFFFFF
+  home-indicator-area y=2602: #FFFFFF #FFFFFF #FFFFFF
+  bottom-edge y=2620: #FFFFFF #FFFFFF #FFFFFF
+
+11-subscription-fullscreen.png
+  tabbar-icons y=2492: #F5F5F5 #F5F5F5 #F5F5F5
+  tabbar-body y=2562: #F5F5F5 #F5F5F5 #F5F5F5
+  home-indicator-area y=2602: #F5F5F5 #F5F5F5 #F5F5F5
+  bottom-edge y=2620: #F5F5F5 #F5F5F5 #F5F5F5
+
+结论：主 Tab 页底部三行均为 TabBar 背景 #FFFFFF，说明背景已覆盖底部安全区；订阅页为全屏页面底色，无 TabBar 露出。

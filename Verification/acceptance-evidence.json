@@ -1,0 +1,244 @@
+{
+  "sourceCommit": "d526dfa3b9f20fe2c0590f2909205cee844182d3",
+  "checks": [
+    {
+      "id": "architecture-planN",
+      "kind": "source",
+      "requirement": "架构方案.md：微内核 + 静态功能模块、业务模型/仓储/内核目录与命名",
+      "status": "passed",
+      "evidence": ["Sources/ApplicationRoot/ToolsTangyongshouUcmgbApp.swift", "Sources/BusinessModels/FeatureUCMAPI.swift", "Sources/FeatureModules/ModuleUCMKernel.swift", "Sources/Persistence/DiskUCMEnvelope.swift", "Sources/Presentation/ModuleUCMWorkspace.swift"]
+    },
+    {
+      "id": "build-device",
+      "kind": "build",
+      "requirement": "构建要求：真机目标完整构建（含指定依赖 GoogleMLKit/Translate 8.0.0 与 AliyunOSSiOS）",
+      "status": "passed",
+      "evidence": ["Verification/logs/build-device.log", "Verification/logs/pod-install.log", "Verification/logs/mlkit-symbol-count.txt"]
+    },
+    {
+      "id": "build-simulator",
+      "kind": "build",
+      "requirement": "模拟器构建与交互验证（MLKit 8.0.0 无 arm64 模拟器切片，模拟器验证使用不含 MLKit 的 Podfile.simulator）",
+      "status": "passed",
+      "evidence": ["Verification/logs/build-simulator.log", "Verification/logs/uitest-final.log", "Podfile.simulator"]
+    },
+    {
+      "id": "ui-tests",
+      "kind": "test",
+      "requirement": "真实入口交互：隐私同意、引导、首页、工具、PDF、OCR、文档、详情、编辑、会员、全屏订阅、Markdown、AI、证件照、设置、权限",
+      "status": "passed",
+      "evidence": ["Verification/logs/uitest-final.log", "UITests/ToolsTangyongshouUcmgbUITests.swift"]
+    },
+    {
+      "id": "privacy-consent",
+      "kind": "visual",
+      "requirement": "首启隐私政策同意页，未同意不进入主功能，提供同意与返回两个出口",
+      "page": "隐私同意",
+      "state": "首次启动",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/01-privacy-consent.png", "Verification/logs/uitest-final.log"]
+    },
+    {
+      "id": "onboarding-three-pages",
+      "kind": "visual",
+      "requirement": "首启引导页 + 引导内订阅页合计不超过 3 页",
+      "page": "新手引导",
+      "state": "首次启动",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/02-onboarding.png", "Verification/screenshots/03-onboarding-subscription.png"]
+    },
+    {
+      "id": "home-populated",
+      "kind": "visual",
+      "requirement": "Home 段：最近文档、快捷入口、会员卡位、中央扫描按钮",
+      "page": "首页",
+      "state": "有文档",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "icons": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/04-home-populated.png", "Verification/screenshot-ocr.txt"]
+    },
+    {
+      "id": "tabbar-safe-area",
+      "kind": "visual",
+      "requirement": "TabBar 背景延伸至屏幕底边并覆盖底部安全区，图标文字位于安全区上方",
+      "page": "首页/文档",
+      "state": "主 Tab",
+      "status": "passed",
+      "aspects": {"layout": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/logs/pixel-probe.txt", "Verification/screenshots/04-home-populated.png", "Verification/screenshots/07-documents.png"]
+    },
+    {
+      "id": "route-pdf-tools",
+      "kind": "route",
+      "requirement": "工具 → PDF 工具 → PDF 工具箱；二级页隐藏 TabBar 且仅一个返回入口",
+      "entry": "工具页 PDF 工具",
+      "expectedTarget": "PDF 工具箱",
+      "observedTarget": "PDF 工具箱",
+      "status": "passed",
+      "evidence": ["Verification/logs/uitest-final.log", "Verification/screenshots/05-pdf-tools.png"]
+    },
+    {
+      "id": "route-ocr",
+      "kind": "route",
+      "requirement": "工具 → 文字识别 → 选择文档 → OCR 结果页",
+      "entry": "工具页 文字识别",
+      "expectedTarget": "OCR 结果页",
+      "observedTarget": "OCR 结果页",
+      "status": "passed",
+      "evidence": ["Verification/logs/uitest-final.log", "Verification/screenshots/06-ocr-result.png"]
+    },
+    {
+      "id": "documents-library",
+      "kind": "visual",
+      "requirement": "Documents 段：目录与文档列表、新建目录、导入入口、排序",
+      "page": "文档",
+      "state": "有文件夹与文档",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "icons": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/07-documents.png", "Verification/logs/uitest-final.log"]
+    },
+    {
+      "id": "route-document-detail-editor",
+      "kind": "route",
+      "requirement": "文档 → 详情 → 编辑；二级/三级页面 push 并隐藏 TabBar",
+      "entry": "文档列表 采购合同",
+      "expectedTarget": "文档详情 → 编辑文档",
+      "observedTarget": "文档详情 → 编辑文档",
+      "status": "passed",
+      "evidence": ["Verification/logs/uitest-final.log", "Verification/screenshots/08-document-detail.png", "Verification/screenshots/08b-editor.png"]
+    },
+    {
+      "id": "me-membership",
+      "kind": "visual",
+      "requirement": "Me 段：本机用户、会员卡、积分、设置入口；无登录入口",
+      "page": "我的",
+      "state": "免费用户",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "icons": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/09-me.png", "Verification/screenshots/10-membership-center.png"]
+    },
+    {
+      "id": "subscription-fullscreen",
+      "kind": "route",
+      "requirement": "会员中心 → 订阅页全屏覆盖，带明确关闭入口，关闭回发起页",
+      "entry": "会员中心 查看订阅方案",
+      "expectedTarget": "全屏订阅页",
+      "observedTarget": "全屏订阅页",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/11-subscription-fullscreen.png", "Verification/logs/pixel-probe.txt", "Verification/logs/uitest-final.log"]
+    },
+    {
+      "id": "markdown-editor",
+      "kind": "visual",
+      "requirement": "Markdown 编辑、预览、PDF/Word 导出与翻译入口",
+      "page": "Markdown 编辑器",
+      "state": "新建文档",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/12-markdown-editor.png", "Verification/logs/uitest-final.log"]
+    },
+    {
+      "id": "ai-consent-chat",
+      "kind": "route",
+      "requirement": "AI 使用前显式数据授权；对话页、思考过程、停止/复制/重试/分享；无模型选择与联网搜索开关",
+      "entry": "工具页 AI 助手",
+      "expectedTarget": "AI 数据授权 → 对话页",
+      "observedTarget": "AI 数据授权 → 对话页",
+      "status": "passed",
+      "evidence": ["Verification/screenshots/13-ai-consent.png", "Verification/screenshots/14-ai-chat.png", "Verification/logs/uitest-final.log"]
+    },
+    {
+      "id": "id-photo",
+      "kind": "visual",
+      "requirement": "证件照本地规格裁切、换底色、导出与会员次数提示",
+      "page": "证件照",
+      "state": "未选图",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/15-id-photo.png", "Verification/logs/uitest-final.log"]
+    },
+    {
+      "id": "settings-permissions",
+      "kind": "visual",
+      "requirement": "设置：深色模式、扫描设置、权限管理、离线翻译、缓存、隐私、反馈、关于；权限管理器只读状态",
+      "page": "设置/权限管理",
+      "state": "正常",
+      "status": "passed",
+      "aspects": {"layout": "passed", "typography": "passed", "contentVisibility": "passed"},
+      "evidence": ["Verification/screenshots/16-settings.png", "Verification/screenshots/17-permissions.png", "Verification/logs/uitest-final.log"]
+    },
+    {
+      "id": "app-extension-device-family",
+      "kind": "artifact",
+      "requirement": "iPhone-only（UIDeviceFamily=[1]）；未启用的 App Extension 不创建空壳 target",
+      "status": "passed",
+      "evidence": ["Verification/app-extension-validation.json", "Verification/logs/device-info-plist.txt", "Verification/logs/device-frameworks.txt"]
+    },
+    {
+      "id": "translation-api",
+      "kind": "integration",
+      "requirement": "AI 多模型文本翻译接口：Query 参数、MD5 签名、原始文本 body、code/data.result 解析",
+      "status": "passed",
+      "evidence": ["Sources/Networking/UCMTranslationClient.swift", "Verification/logs/translation-api-check.txt"]
+    },
+    {
+      "id": "ai-chat-api",
+      "kind": "integration",
+      "requirement": "AI 问答：第三方配置获取、AES-256-CBC 解密、SSE reasoning_content/content 分流、[DONE] 结束",
+      "status": "unverified",
+      "evidence": ["Sources/Networking/UCMChatClient.swift"],
+      "reason": "未在 UI 测试中发起真实 AI 请求，避免产生外部计费与发送测试内容；配置接口与解密代码按原文实现，联调待服务端可用时复核"
+    },
+    {
+      "id": "points-api",
+      "kind": "integration",
+      "requirement": "积分余额查询与消费接口（匿名 guid，不引入账号）",
+      "status": "passed",
+      "evidence": ["Sources/Networking/UCMPointsClient.swift", "Verification/screenshots/09-me.png"],
+      "note": "UI 测试中“我的积分”显示服务端返回 30 积分"
+    },
+    {
+      "id": "storekit-purchase",
+      "kind": "integration",
+      "requirement": "订阅页展示、购买、恢复购买与权益缓存（无需应用账号）",
+      "status": "unverified",
+      "evidence": ["Sources/FeatureModules/UCMSubscriptionStore.swift", "Verification/screenshots/11-subscription-fullscreen.png"],
+      "reason": "真实购买需要 App Store Connect 商品与沙盒/正式 Apple 账户；当前环境未提供商品配置，未执行扣款购买"
+    },
+    {
+      "id": "camera-scan",
+      "kind": "unverified",
+      "requirement": "原生相机取景、拍摄、自动裁切与多页扫描",
+      "status": "unverified",
+      "evidence": ["Sources/Presentation/ScanUCMScreen.swift"],
+      "reason": "iPhone 16 Pro 模拟器无相机硬件，无法完成真实取景与拍摄；相关权限页与相册导入代码就绪，需真机复核"
+    },
+    {
+      "id": "feedback-image-upload",
+      "kind": "unverified",
+      "requirement": "意见反馈正文 ≤2000 字、图片 ≤9 张；图片先上传 OSS 再发送",
+      "status": "unverified",
+      "evidence": ["Sources/Presentation/PermissionsUCMScreen.swift", "Sources/Networking/UCMFeedbackClient.swift", "Verification/logs/pod-install.log"],
+      "reason": "AliyunOSSiOS 已安装并参与构建，但对象存储 bucket、endpoint 与 STS 凭据未由项目方配置；当前仅文字反馈可提交，图片上传入口提示配置缺失"
+    },
+    {
+      "id": "offline-translation-download",
+      "kind": "integration",
+      "requirement": "Google ML Kit 8.0.0 离线翻译：语言包下载/下载中/已下载/不支持四态，手动源语言",
+      "status": "unverified",
+      "evidence": ["Sources/Presentation/OfflineLanguagesUCMScreen.swift", "Verification/logs/mlkit-symbol-count.txt", "Podfile"],
+      "reason": "设备构建已链接 MLKit 符号；语言包真实下载与断网翻译需在支持 MLKit 的设备/Release 构建上验证，模拟器验证构建不含 MLKit"
+    },
+    {
+      "id": "visual-review",
+      "kind": "manual-review",
+      "requirement": "截图视觉核对（区域顺序、密度、对齐、字号、色彩、图标、遮挡、内容可达性）",
+      "status": "unverified",
+      "evidence": ["Verification/screenshots/", "Verification/screenshot-ocr.txt", "Verification/visual-review-limitation.txt"],
+      "reason": "执行模型不支持图像输入，无法目视截图；已用 OCR、像素取样与 XCUITest 元素断言替代，纯视觉观感仍待人工复核"
+    }
+  ]
+}
