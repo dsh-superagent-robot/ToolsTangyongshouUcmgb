@@ -1,0 +1,787 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		072988A2EB233C9B4D9EFDFB /* UCMImageProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2080C4D82961C73EDF5E261 /* UCMImageProcessor.swift */; };
+		0A0617308A57AC70BD5842FD /* UCMSubscriptionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 175B358B420609EF1FA018B7 /* UCMSubscriptionStore.swift */; };
+		0EF9222FCBE151869E51A834 /* MeUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B16EB1BB18D9C5529950B7A8 /* MeUCMScreen.swift */; };
+		10F51B74858FF9A030EEAC96 /* SignatureIDPhotoUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11696ADC159C0992B9C19C3B /* SignatureIDPhotoUCMScreen.swift */; };
+		11D1330F931A05B6C78F51CF /* PermissionsUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F7F007E3C0141A700976FA4 /* PermissionsUCMScreen.swift */; };
+		1F1640C8CB7CAD8369FF5EE7 /* UCMNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53EB9E423F3EA434C63B164A /* UCMNetworkClient.swift */; };
+		2096D4ACA7AB8CDCC4642335 /* ScanUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E0692FFC230D27D0C01153 /* ScanUCMScreen.swift */; };
+		29CBD651E0306262A0D52575 /* EditorUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B05789FA1211B13C3D7A3D /* EditorUCMScreen.swift */; };
+		2F89C496A90E747806767649 /* SettingsUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EDF1720691DCC62DD92C24B /* SettingsUCMScreen.swift */; };
+		342DDEE0291E6842B6604162 /* UCMCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0C0C98E08B923AE4A5AF5E /* UCMCrypto.swift */; };
+		461ABDBD8D13AF8C230AB592 /* PDFUCMFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41B14E78751BCA6321C89373 /* PDFUCMFeature.swift */; };
+		536AB60B8CA4AAF90CDA1B95 /* EditUCMRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B49474B9003A3E418C84161 /* EditUCMRules.swift */; };
+		5405232870A77B6E8C97BCA8 /* BootstrapUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 628E7BC975061DEBDF01D89F /* BootstrapUCMScreen.swift */; };
+		55761C7917B259737F8BC9BE /* RecordsUCMFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00A3FA133E571F2FA4662B7B /* RecordsUCMFeature.swift */; };
+		581260F95D20DE70CB99DB32 /* UCMDemoSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60D14D6A021A0191CE00FFC9 /* UCMDemoSeeder.swift */; };
+		5D087B0C08154C61DA12ADF1 /* ModuleUCMWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD873B24F06C07FAA7CD8B9E /* ModuleUCMWorkspace.swift */; };
+		6763245B2ED7694DE61F9C42 /* MarkdownUCMRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8BED88C5FBB6F720AABFE0B /* MarkdownUCMRenderer.swift */; };
+		6B1DAD8C8339EF7C15FC11C1 /* UCMTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 325DF88F6F1F1A09CA084C79 /* UCMTheme.swift */; };
+		6ED088E0E38599CCF0AF383D /* DiskUCMEnvelope.swift in Sources */ = {isa = PBXBuildFile; fileRef = 215D8F52D657FB15BE281405 /* DiskUCMEnvelope.swift */; };
+		74273D22F7CA7DD9557027FD /* UCMTranslationClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BF2B75358F8A750135984E5 /* UCMTranslationClient.swift */; };
+		77E23F4ABF7F748C358FEAB7 /* FeatureUCMAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94C094A9665C497FB4FBE327 /* FeatureUCMAPI.swift */; };
+		7846F72DD59FF7090CEFA7E6 /* RecordsUCMRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40A2914A8299DC028C263B6B /* RecordsUCMRecord.swift */; };
+		7B4C1C0613C3E852C9F28FB1 /* OfflineLanguagesUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34DCBF063B2EA55F8E62F3F9 /* OfflineLanguagesUCMScreen.swift */; };
+		7D667D614D0218C1D78BA285 /* OCRUCMFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 489964FB7B09CDC73EDB064B /* OCRUCMFeature.swift */; };
+		7F5CD76D3E016CC31FD6EE79 /* UCMLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B3556CEC7FB45B6C420510 /* UCMLanguage.swift */; };
+		8219BA3B1A6C72C97E1C9183 /* ToolsTangyongshouUcmgbApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA96775FED82AEF2F5CC7C0B /* ToolsTangyongshouUcmgbApp.swift */; };
+		8E40CE7B402B69DCC2DB91D0 /* RedactionWatermarkUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC6AFFF83257D75A7F24022 /* RedactionWatermarkUCMScreen.swift */; };
+		8ECA85C2D4E2BBFD9FB110E1 /* AppUCMError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4429C6559A573E695CDE3E23 /* AppUCMError.swift */; };
+		926FD62AB216676600388588 /* UCMFeedbackClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BDEA38496C49907DA64A9E8 /* UCMFeedbackClient.swift */; };
+		959FD6313F26FC7076B4F53B /* CommitUCMOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C17FBFEA3ACE8EBD67C84C1 /* CommitUCMOperation.swift */; };
+		95F0490DD9ECD0E7A6D7E83D /* UCMChatClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E3905D22B736B7B8436AF3 /* UCMChatClient.swift */; };
+		A17EBE21D4C2CB8CB61AD0B2 /* ToolsTangyongshouUcmgbUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31D14D9D39ED79BE61C1F5C7 /* ToolsTangyongshouUcmgbUITests.swift */; };
+		A281145871699A775B599F3C /* HomeUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08DC3886152705F0C8D02953 /* HomeUCMScreen.swift */; };
+		A886E6E63F9F535C5B86F41C /* Pods_ToolsTangyongshouUcmgb.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CAF3B068FC0919BAD7CABBD8 /* Pods_ToolsTangyongshouUcmgb.framework */; };
+		AAD0A104807CB15356B5E34D /* IDPhotoUCMFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2632CF02976E28ADCB4F24EA /* IDPhotoUCMFeature.swift */; };
+		B187C3B8FD8DA4E6423765E5 /* AIChatUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E5FFCF39FB365C2B9BA3295 /* AIChatUCMScreen.swift */; };
+		B18F226B68CE10F43938768B /* UCMPointsClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC93A96FD5CE7D4392AF3361 /* UCMPointsClient.swift */; };
+		B2EF73D6352CC009D07E1098 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C21854200AFC01E692725CE8 /* InfoPlist.xcstrings */; };
+		BA63D34FBCF0893EBF969300 /* UCMPointsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8EC4509DC5B7C7737C99D5C /* UCMPointsStore.swift */; };
+		BD79D2589A17CCBDC9871AAB /* DocumentDetailUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C52B34621ED0BB3ACCC16217 /* DocumentDetailUCMScreen.swift */; };
+		BD91C337EB257B19D6D00169 /* DocumentsUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFC44EFC71BA2A0BF9BD94F9 /* DocumentsUCMScreen.swift */; };
+		BE01D6B5A36D8967F183BBFC /* AppUCMContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5709956E3C0108A712A9E7 /* AppUCMContext.swift */; };
+		CC1C44833FC6BABDFE12F5BC /* OCRUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6BED93C08FE4E5001831662 /* OCRUCMScreen.swift */; };
+		D1059B57435E938F005D1A5E /* ToolsUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC011B5EA3C1D6A613D77C48 /* ToolsUCMScreen.swift */; };
+		D6288089CDB1E305BD7E3707 /* EditorToolSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D067A69F1D01D315E65531D /* EditorToolSheets.swift */; };
+		D75291F96883EBC07FFC30D5 /* RecordsUCMSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2569A9AEE8F9B97BE9FAFFC /* RecordsUCMSnapshot.swift */; };
+		DA8D6E137D13E2DB5BBC882D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2CA909208F3FA8195B9EF8DA /* Assets.xcassets */; };
+		E0F1D52582EAC08866399EBB /* MarkdownEditorUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7048F09B3F9C99AF74B8541 /* MarkdownEditorUCMScreen.swift */; };
+		E1021B7E0697C79A88024230 /* PDFToolsUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B091806A463893B052303B /* PDFToolsUCMScreen.swift */; };
+		E3F1B75661330B7438CACAFA /* TranslationUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F3F6FF2C24AC415BBAC580 /* TranslationUCMScreen.swift */; };
+		F08B61B24CEC6DDC039324F3 /* FileUCMStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48A9E1CB7427896619FA7C89 /* FileUCMStorage.swift */; };
+		F51FAFF002D227DCBDC6F66D /* UCMSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A644C8418C8DD8131296659B /* UCMSettingsStore.swift */; };
+		F889A6822B40697D6F9DA166 /* SubscriptionUCMScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3D36F6F690131F6CC42C55B /* SubscriptionUCMScreen.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		847AB8BB44EE755B5C02A4C2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31157A2CD690D4CEB27A8C46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6B72715B958BF7A986738C98;
+			remoteInfo = ToolsTangyongshouUcmgb;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00A3FA133E571F2FA4662B7B /* RecordsUCMFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsUCMFeature.swift; sourceTree = "<group>"; };
+		08DC3886152705F0C8D02953 /* HomeUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeUCMScreen.swift; sourceTree = "<group>"; };
+		0BDEA38496C49907DA64A9E8 /* UCMFeedbackClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMFeedbackClient.swift; sourceTree = "<group>"; };
+		11696ADC159C0992B9C19C3B /* SignatureIDPhotoUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignatureIDPhotoUCMScreen.swift; sourceTree = "<group>"; };
+		16E3905D22B736B7B8436AF3 /* UCMChatClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMChatClient.swift; sourceTree = "<group>"; };
+		175B358B420609EF1FA018B7 /* UCMSubscriptionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMSubscriptionStore.swift; sourceTree = "<group>"; };
+		190F685AAC19E45E71B3F170 /* ToolsTangyongshouUcmgbUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ToolsTangyongshouUcmgbUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1E5FFCF39FB365C2B9BA3295 /* AIChatUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIChatUCMScreen.swift; sourceTree = "<group>"; };
+		215D8F52D657FB15BE281405 /* DiskUCMEnvelope.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskUCMEnvelope.swift; sourceTree = "<group>"; };
+		2632CF02976E28ADCB4F24EA /* IDPhotoUCMFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IDPhotoUCMFeature.swift; sourceTree = "<group>"; };
+		2CA909208F3FA8195B9EF8DA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		31D14D9D39ED79BE61C1F5C7 /* ToolsTangyongshouUcmgbUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsTangyongshouUcmgbUITests.swift; sourceTree = "<group>"; };
+		325DF88F6F1F1A09CA084C79 /* UCMTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMTheme.swift; sourceTree = "<group>"; };
+		34DCBF063B2EA55F8E62F3F9 /* OfflineLanguagesUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineLanguagesUCMScreen.swift; sourceTree = "<group>"; };
+		37AE161B1E1483FAAFB3D127 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		40A2914A8299DC028C263B6B /* RecordsUCMRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsUCMRecord.swift; sourceTree = "<group>"; };
+		41B14E78751BCA6321C89373 /* PDFUCMFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFUCMFeature.swift; sourceTree = "<group>"; };
+		4429C6559A573E695CDE3E23 /* AppUCMError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUCMError.swift; sourceTree = "<group>"; };
+		489964FB7B09CDC73EDB064B /* OCRUCMFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRUCMFeature.swift; sourceTree = "<group>"; };
+		48A9E1CB7427896619FA7C89 /* FileUCMStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileUCMStorage.swift; sourceTree = "<group>"; };
+		4BF2B75358F8A750135984E5 /* UCMTranslationClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMTranslationClient.swift; sourceTree = "<group>"; };
+		4F7F007E3C0141A700976FA4 /* PermissionsUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsUCMScreen.swift; sourceTree = "<group>"; };
+		53EB9E423F3EA434C63B164A /* UCMNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMNetworkClient.swift; sourceTree = "<group>"; };
+		55B091806A463893B052303B /* PDFToolsUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFToolsUCMScreen.swift; sourceTree = "<group>"; };
+		5B49474B9003A3E418C84161 /* EditUCMRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditUCMRules.swift; sourceTree = "<group>"; };
+		60D14D6A021A0191CE00FFC9 /* UCMDemoSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMDemoSeeder.swift; sourceTree = "<group>"; };
+		628E7BC975061DEBDF01D89F /* BootstrapUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BootstrapUCMScreen.swift; sourceTree = "<group>"; };
+		6D067A69F1D01D315E65531D /* EditorToolSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorToolSheets.swift; sourceTree = "<group>"; };
+		74F4F513595FF817670F22CB /* ToolsTangyongshouUcmgb.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ToolsTangyongshouUcmgb.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C17FBFEA3ACE8EBD67C84C1 /* CommitUCMOperation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommitUCMOperation.swift; sourceTree = "<group>"; };
+		7EDF1720691DCC62DD92C24B /* SettingsUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsUCMScreen.swift; sourceTree = "<group>"; };
+		80E0692FFC230D27D0C01153 /* ScanUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanUCMScreen.swift; sourceTree = "<group>"; };
+		8EC6AFFF83257D75A7F24022 /* RedactionWatermarkUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RedactionWatermarkUCMScreen.swift; sourceTree = "<group>"; };
+		94C094A9665C497FB4FBE327 /* FeatureUCMAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureUCMAPI.swift; sourceTree = "<group>"; };
+		9A9C938CC8BB76060AF2DF1C /* ToolsTangyongshouUcmgb-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ToolsTangyongshouUcmgb-Bridging-Header.h"; sourceTree = "<group>"; };
+		A0B05789FA1211B13C3D7A3D /* EditorUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorUCMScreen.swift; sourceTree = "<group>"; };
+		A644C8418C8DD8131296659B /* UCMSettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMSettingsStore.swift; sourceTree = "<group>"; };
+		A8BED88C5FBB6F720AABFE0B /* MarkdownUCMRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownUCMRenderer.swift; sourceTree = "<group>"; };
+		A8EC4509DC5B7C7737C99D5C /* UCMPointsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMPointsStore.swift; sourceTree = "<group>"; };
+		AA96775FED82AEF2F5CC7C0B /* ToolsTangyongshouUcmgbApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsTangyongshouUcmgbApp.swift; sourceTree = "<group>"; };
+		AD4081BF29B7332983D59320 /* Pods-ToolsTangyongshouUcmgb.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ToolsTangyongshouUcmgb.debug.xcconfig"; path = "Target Support Files/Pods-ToolsTangyongshouUcmgb/Pods-ToolsTangyongshouUcmgb.debug.xcconfig"; sourceTree = "<group>"; };
+		AFC44EFC71BA2A0BF9BD94F9 /* DocumentsUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentsUCMScreen.swift; sourceTree = "<group>"; };
+		B0F3F6FF2C24AC415BBAC580 /* TranslationUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationUCMScreen.swift; sourceTree = "<group>"; };
+		B16EB1BB18D9C5529950B7A8 /* MeUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeUCMScreen.swift; sourceTree = "<group>"; };
+		B2080C4D82961C73EDF5E261 /* UCMImageProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMImageProcessor.swift; sourceTree = "<group>"; };
+		BC93A96FD5CE7D4392AF3361 /* UCMPointsClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMPointsClient.swift; sourceTree = "<group>"; };
+		C21854200AFC01E692725CE8 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		C2569A9AEE8F9B97BE9FAFFC /* RecordsUCMSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsUCMSnapshot.swift; sourceTree = "<group>"; };
+		C52B34621ED0BB3ACCC16217 /* DocumentDetailUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentDetailUCMScreen.swift; sourceTree = "<group>"; };
+		CA5709956E3C0108A712A9E7 /* AppUCMContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUCMContext.swift; sourceTree = "<group>"; };
+		CAF3B068FC0919BAD7CABBD8 /* Pods_ToolsTangyongshouUcmgb.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ToolsTangyongshouUcmgb.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC011B5EA3C1D6A613D77C48 /* ToolsUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsUCMScreen.swift; sourceTree = "<group>"; };
+		D3D36F6F690131F6CC42C55B /* SubscriptionUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionUCMScreen.swift; sourceTree = "<group>"; };
+		D6BED93C08FE4E5001831662 /* OCRUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRUCMScreen.swift; sourceTree = "<group>"; };
+		D7048F09B3F9C99AF74B8541 /* MarkdownEditorUCMScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownEditorUCMScreen.swift; sourceTree = "<group>"; };
+		DB0C0C98E08B923AE4A5AF5E /* UCMCrypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMCrypto.swift; sourceTree = "<group>"; };
+		DD873B24F06C07FAA7CD8B9E /* ModuleUCMWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleUCMWorkspace.swift; sourceTree = "<group>"; };
+		F5B3556CEC7FB45B6C420510 /* UCMLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UCMLanguage.swift; sourceTree = "<group>"; };
+		F7EE21A863A2D5653F123308 /* Pods-ToolsTangyongshouUcmgb.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ToolsTangyongshouUcmgb.release.xcconfig"; path = "Target Support Files/Pods-ToolsTangyongshouUcmgb/Pods-ToolsTangyongshouUcmgb.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6F4FC9CB39C858D7225B9D4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A886E6E63F9F535C5B86F41C /* Pods_ToolsTangyongshouUcmgb.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		083C279696C0EFD6ED1E5CAA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				74F4F513595FF817670F22CB /* ToolsTangyongshouUcmgb.app */,
+				190F685AAC19E45E71B3F170 /* ToolsTangyongshouUcmgbUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1FBB60256D69D3D8FC0656E8 /* ApplicationRoot */ = {
+			isa = PBXGroup;
+			children = (
+				AA96775FED82AEF2F5CC7C0B /* ToolsTangyongshouUcmgbApp.swift */,
+			);
+			path = ApplicationRoot;
+			sourceTree = "<group>";
+		};
+		3A0F788F402C0266A6065628 = {
+			isa = PBXGroup;
+			children = (
+				51201C46E00ABEDB01D6B3DB /* Sources */,
+				BD19E336F0CD02C2120A2167 /* UITests */,
+				083C279696C0EFD6ED1E5CAA /* Products */,
+				EF9A5EB364E497845A555ECD /* Pods */,
+				82A34AC1963BE5FFF151FF04 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		51201C46E00ABEDB01D6B3DB /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1FBB60256D69D3D8FC0656E8 /* ApplicationRoot */,
+				B50BCA6A80F5A114DF3705A3 /* BusinessModels */,
+				687BD2DC61963E70935DACC1 /* FeatureModules */,
+				B08AA9F7EFED750704BB7701 /* KernelContracts */,
+				A15EDC840D8F75E5D51201E6 /* Networking */,
+				E8C80E78FD18CCCF05D66758 /* Persistence */,
+				A3F930F67C2CACFA92D2D81B /* Presentation */,
+				723AE11B8C04E6F076D0CD96 /* Resources */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		687BD2DC61963E70935DACC1 /* FeatureModules */ = {
+			isa = PBXGroup;
+			children = (
+				2632CF02976E28ADCB4F24EA /* IDPhotoUCMFeature.swift */,
+				A8BED88C5FBB6F720AABFE0B /* MarkdownUCMRenderer.swift */,
+				489964FB7B09CDC73EDB064B /* OCRUCMFeature.swift */,
+				41B14E78751BCA6321C89373 /* PDFUCMFeature.swift */,
+				00A3FA133E571F2FA4662B7B /* RecordsUCMFeature.swift */,
+				B2080C4D82961C73EDF5E261 /* UCMImageProcessor.swift */,
+				A8EC4509DC5B7C7737C99D5C /* UCMPointsStore.swift */,
+				A644C8418C8DD8131296659B /* UCMSettingsStore.swift */,
+				175B358B420609EF1FA018B7 /* UCMSubscriptionStore.swift */,
+			);
+			path = FeatureModules;
+			sourceTree = "<group>";
+		};
+		723AE11B8C04E6F076D0CD96 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2CA909208F3FA8195B9EF8DA /* Assets.xcassets */,
+				37AE161B1E1483FAAFB3D127 /* Info.plist */,
+				C21854200AFC01E692725CE8 /* InfoPlist.xcstrings */,
+				9A9C938CC8BB76060AF2DF1C /* ToolsTangyongshouUcmgb-Bridging-Header.h */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		82A34AC1963BE5FFF151FF04 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CAF3B068FC0919BAD7CABBD8 /* Pods_ToolsTangyongshouUcmgb.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A15EDC840D8F75E5D51201E6 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				16E3905D22B736B7B8436AF3 /* UCMChatClient.swift */,
+				DB0C0C98E08B923AE4A5AF5E /* UCMCrypto.swift */,
+				0BDEA38496C49907DA64A9E8 /* UCMFeedbackClient.swift */,
+				F5B3556CEC7FB45B6C420510 /* UCMLanguage.swift */,
+				53EB9E423F3EA434C63B164A /* UCMNetworkClient.swift */,
+				BC93A96FD5CE7D4392AF3361 /* UCMPointsClient.swift */,
+				4BF2B75358F8A750135984E5 /* UCMTranslationClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		A3F930F67C2CACFA92D2D81B /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				1E5FFCF39FB365C2B9BA3295 /* AIChatUCMScreen.swift */,
+				CA5709956E3C0108A712A9E7 /* AppUCMContext.swift */,
+				628E7BC975061DEBDF01D89F /* BootstrapUCMScreen.swift */,
+				C52B34621ED0BB3ACCC16217 /* DocumentDetailUCMScreen.swift */,
+				AFC44EFC71BA2A0BF9BD94F9 /* DocumentsUCMScreen.swift */,
+				6D067A69F1D01D315E65531D /* EditorToolSheets.swift */,
+				A0B05789FA1211B13C3D7A3D /* EditorUCMScreen.swift */,
+				08DC3886152705F0C8D02953 /* HomeUCMScreen.swift */,
+				D7048F09B3F9C99AF74B8541 /* MarkdownEditorUCMScreen.swift */,
+				B16EB1BB18D9C5529950B7A8 /* MeUCMScreen.swift */,
+				DD873B24F06C07FAA7CD8B9E /* ModuleUCMWorkspace.swift */,
+				D6BED93C08FE4E5001831662 /* OCRUCMScreen.swift */,
+				34DCBF063B2EA55F8E62F3F9 /* OfflineLanguagesUCMScreen.swift */,
+				55B091806A463893B052303B /* PDFToolsUCMScreen.swift */,
+				4F7F007E3C0141A700976FA4 /* PermissionsUCMScreen.swift */,
+				8EC6AFFF83257D75A7F24022 /* RedactionWatermarkUCMScreen.swift */,
+				80E0692FFC230D27D0C01153 /* ScanUCMScreen.swift */,
+				7EDF1720691DCC62DD92C24B /* SettingsUCMScreen.swift */,
+				11696ADC159C0992B9C19C3B /* SignatureIDPhotoUCMScreen.swift */,
+				D3D36F6F690131F6CC42C55B /* SubscriptionUCMScreen.swift */,
+				CC011B5EA3C1D6A613D77C48 /* ToolsUCMScreen.swift */,
+				B0F3F6FF2C24AC415BBAC580 /* TranslationUCMScreen.swift */,
+				60D14D6A021A0191CE00FFC9 /* UCMDemoSeeder.swift */,
+				325DF88F6F1F1A09CA084C79 /* UCMTheme.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		B08AA9F7EFED750704BB7701 /* KernelContracts */ = {
+			isa = PBXGroup;
+			children = (
+				7C17FBFEA3ACE8EBD67C84C1 /* CommitUCMOperation.swift */,
+			);
+			path = KernelContracts;
+			sourceTree = "<group>";
+		};
+		B50BCA6A80F5A114DF3705A3 /* BusinessModels */ = {
+			isa = PBXGroup;
+			children = (
+				4429C6559A573E695CDE3E23 /* AppUCMError.swift */,
+				5B49474B9003A3E418C84161 /* EditUCMRules.swift */,
+				94C094A9665C497FB4FBE327 /* FeatureUCMAPI.swift */,
+				40A2914A8299DC028C263B6B /* RecordsUCMRecord.swift */,
+				C2569A9AEE8F9B97BE9FAFFC /* RecordsUCMSnapshot.swift */,
+			);
+			path = BusinessModels;
+			sourceTree = "<group>";
+		};
+		BD19E336F0CD02C2120A2167 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				31D14D9D39ED79BE61C1F5C7 /* ToolsTangyongshouUcmgbUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		E8C80E78FD18CCCF05D66758 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				215D8F52D657FB15BE281405 /* DiskUCMEnvelope.swift */,
+				48A9E1CB7427896619FA7C89 /* FileUCMStorage.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		EF9A5EB364E497845A555ECD /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				AD4081BF29B7332983D59320 /* Pods-ToolsTangyongshouUcmgb.debug.xcconfig */,
+				F7EE21A863A2D5653F123308 /* Pods-ToolsTangyongshouUcmgb.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		68644E350B2D970631089015 /* ToolsTangyongshouUcmgbUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7FEE6140E0D7CD639D6BBBCD /* Build configuration list for PBXNativeTarget "ToolsTangyongshouUcmgbUITests" */;
+			buildPhases = (
+				3C3C356D2BAEEFD98EC33152 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				239D00980053F77322781159 /* PBXTargetDependency */,
+			);
+			name = ToolsTangyongshouUcmgbUITests;
+			productName = ToolsTangyongshouUcmgbUITests;
+			productReference = 190F685AAC19E45E71B3F170 /* ToolsTangyongshouUcmgbUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6B72715B958BF7A986738C98 /* ToolsTangyongshouUcmgb */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A19C7EF50E89220EB343A7BC /* Build configuration list for PBXNativeTarget "ToolsTangyongshouUcmgb" */;
+			buildPhases = (
+				D87A00BC91B642E2E08031C4 /* [CP] Check Pods Manifest.lock */,
+				80F4FB88B44ACCD467457738 /* Sources */,
+				2D5B67D1EA2B15EE3E4346B3 /* Resources */,
+				6F4FC9CB39C858D7225B9D4E /* Frameworks */,
+				FC65D56C9B6C8011CE073D7A /* [CP] Embed Pods Frameworks */,
+				C1C2B8E5F58983F50F5D8451 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ToolsTangyongshouUcmgb;
+			productName = ToolsTangyongshouUcmgb;
+			productReference = 74F4F513595FF817670F22CB /* ToolsTangyongshouUcmgb.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		31157A2CD690D4CEB27A8C46 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					68644E350B2D970631089015 = {
+						TestTargetID = 6B72715B958BF7A986738C98;
+					};
+					6B72715B958BF7A986738C98 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 86B4D1F783B79A0167549372 /* Build configuration list for PBXProject "ToolsTangyongshouUcmgb" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"zh-Hans",
+			);
+			mainGroup = 3A0F788F402C0266A6065628;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 083C279696C0EFD6ED1E5CAA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6B72715B958BF7A986738C98 /* ToolsTangyongshouUcmgb */,
+				68644E350B2D970631089015 /* ToolsTangyongshouUcmgbUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2D5B67D1EA2B15EE3E4346B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA8D6E137D13E2DB5BBC882D /* Assets.xcassets in Resources */,
+				B2EF73D6352CC009D07E1098 /* InfoPlist.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C1C2B8E5F58983F50F5D8451 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ToolsTangyongshouUcmgb/Pods-ToolsTangyongshouUcmgb-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ToolsTangyongshouUcmgb/Pods-ToolsTangyongshouUcmgb-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ToolsTangyongshouUcmgb/Pods-ToolsTangyongshouUcmgb-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D87A00BC91B642E2E08031C4 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ToolsTangyongshouUcmgb-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FC65D56C9B6C8011CE073D7A /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ToolsTangyongshouUcmgb/Pods-ToolsTangyongshouUcmgb-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ToolsTangyongshouUcmgb/Pods-ToolsTangyongshouUcmgb-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ToolsTangyongshouUcmgb/Pods-ToolsTangyongshouUcmgb-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3C3C356D2BAEEFD98EC33152 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A17EBE21D4C2CB8CB61AD0B2 /* ToolsTangyongshouUcmgbUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80F4FB88B44ACCD467457738 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B187C3B8FD8DA4E6423765E5 /* AIChatUCMScreen.swift in Sources */,
+				BE01D6B5A36D8967F183BBFC /* AppUCMContext.swift in Sources */,
+				8ECA85C2D4E2BBFD9FB110E1 /* AppUCMError.swift in Sources */,
+				5405232870A77B6E8C97BCA8 /* BootstrapUCMScreen.swift in Sources */,
+				959FD6313F26FC7076B4F53B /* CommitUCMOperation.swift in Sources */,
+				6ED088E0E38599CCF0AF383D /* DiskUCMEnvelope.swift in Sources */,
+				BD79D2589A17CCBDC9871AAB /* DocumentDetailUCMScreen.swift in Sources */,
+				BD91C337EB257B19D6D00169 /* DocumentsUCMScreen.swift in Sources */,
+				536AB60B8CA4AAF90CDA1B95 /* EditUCMRules.swift in Sources */,
+				D6288089CDB1E305BD7E3707 /* EditorToolSheets.swift in Sources */,
+				29CBD651E0306262A0D52575 /* EditorUCMScreen.swift in Sources */,
+				77E23F4ABF7F748C358FEAB7 /* FeatureUCMAPI.swift in Sources */,
+				F08B61B24CEC6DDC039324F3 /* FileUCMStorage.swift in Sources */,
+				A281145871699A775B599F3C /* HomeUCMScreen.swift in Sources */,
+				AAD0A104807CB15356B5E34D /* IDPhotoUCMFeature.swift in Sources */,
+				E0F1D52582EAC08866399EBB /* MarkdownEditorUCMScreen.swift in Sources */,
+				6763245B2ED7694DE61F9C42 /* MarkdownUCMRenderer.swift in Sources */,
+				0EF9222FCBE151869E51A834 /* MeUCMScreen.swift in Sources */,
+				5D087B0C08154C61DA12ADF1 /* ModuleUCMWorkspace.swift in Sources */,
+				7D667D614D0218C1D78BA285 /* OCRUCMFeature.swift in Sources */,
+				CC1C44833FC6BABDFE12F5BC /* OCRUCMScreen.swift in Sources */,
+				7B4C1C0613C3E852C9F28FB1 /* OfflineLanguagesUCMScreen.swift in Sources */,
+				E1021B7E0697C79A88024230 /* PDFToolsUCMScreen.swift in Sources */,
+				461ABDBD8D13AF8C230AB592 /* PDFUCMFeature.swift in Sources */,
+				11D1330F931A05B6C78F51CF /* PermissionsUCMScreen.swift in Sources */,
+				55761C7917B259737F8BC9BE /* RecordsUCMFeature.swift in Sources */,
+				7846F72DD59FF7090CEFA7E6 /* RecordsUCMRecord.swift in Sources */,
+				D75291F96883EBC07FFC30D5 /* RecordsUCMSnapshot.swift in Sources */,
+				8E40CE7B402B69DCC2DB91D0 /* RedactionWatermarkUCMScreen.swift in Sources */,
+				2096D4ACA7AB8CDCC4642335 /* ScanUCMScreen.swift in Sources */,
+				2F89C496A90E747806767649 /* SettingsUCMScreen.swift in Sources */,
+				10F51B74858FF9A030EEAC96 /* SignatureIDPhotoUCMScreen.swift in Sources */,
+				F889A6822B40697D6F9DA166 /* SubscriptionUCMScreen.swift in Sources */,
+				8219BA3B1A6C72C97E1C9183 /* ToolsTangyongshouUcmgbApp.swift in Sources */,
+				D1059B57435E938F005D1A5E /* ToolsUCMScreen.swift in Sources */,
+				E3F1B75661330B7438CACAFA /* TranslationUCMScreen.swift in Sources */,
+				95F0490DD9ECD0E7A6D7E83D /* UCMChatClient.swift in Sources */,
+				342DDEE0291E6842B6604162 /* UCMCrypto.swift in Sources */,
+				581260F95D20DE70CB99DB32 /* UCMDemoSeeder.swift in Sources */,
+				926FD62AB216676600388588 /* UCMFeedbackClient.swift in Sources */,
+				072988A2EB233C9B4D9EFDFB /* UCMImageProcessor.swift in Sources */,
+				7F5CD76D3E016CC31FD6EE79 /* UCMLanguage.swift in Sources */,
+				1F1640C8CB7CAD8369FF5EE7 /* UCMNetworkClient.swift in Sources */,
+				B18F226B68CE10F43938768B /* UCMPointsClient.swift in Sources */,
+				BA63D34FBCF0893EBF969300 /* UCMPointsStore.swift in Sources */,
+				F51FAFF002D227DCBDC6F66D /* UCMSettingsStore.swift in Sources */,
+				0A0617308A57AC70BD5842FD /* UCMSubscriptionStore.swift in Sources */,
+				6B1DAD8C8339EF7C15FC11C1 /* UCMTheme.swift in Sources */,
+				74273D22F7CA7DD9557027FD /* UCMTranslationClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		239D00980053F77322781159 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6B72715B958BF7A986738C98 /* ToolsTangyongshouUcmgb */;
+			targetProxy = 847AB8BB44EE755B5C02A4C2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		393CC09D78207340D2D7B801 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scanner.merge.drift.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = ToolsTangyongshouUcmgb;
+			};
+			name = Release;
+		};
+		3DCA2C22009F2875E0EC002A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scanner.merge.drift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		4F2F227E1764BEE27E2FD75D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AD4081BF29B7332983D59320 /* Pods-ToolsTangyongshouUcmgb.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = ToolsTangyongshouUcmgb;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/Resources/ToolsTangyongshouUcmgb-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		686FF1048AF2DD9A8A0D40AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F7EE21A863A2D5653F123308 /* Pods-ToolsTangyongshouUcmgb.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = ToolsTangyongshouUcmgb;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "Sources/Resources/ToolsTangyongshouUcmgb-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AB198C9EDFDF2E135715A476 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scanner.merge.drift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		CABDE15EA0B9233776EEC073 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.scanner.merge.drift.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = ToolsTangyongshouUcmgb;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7FEE6140E0D7CD639D6BBBCD /* Build configuration list for PBXNativeTarget "ToolsTangyongshouUcmgbUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CABDE15EA0B9233776EEC073 /* Debug */,
+				393CC09D78207340D2D7B801 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		86B4D1F783B79A0167549372 /* Build configuration list for PBXProject "ToolsTangyongshouUcmgb" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB198C9EDFDF2E135715A476 /* Debug */,
+				3DCA2C22009F2875E0EC002A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A19C7EF50E89220EB343A7BC /* Build configuration list for PBXNativeTarget "ToolsTangyongshouUcmgb" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F2F227E1764BEE27E2FD75D /* Debug */,
+				686FF1048AF2DD9A8A0D40AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 31157A2CD690D4CEB27A8C46 /* Project object */;
+}

@@ -1,0 +1,8 @@
+AliyunOSSiOS.framework
+FBLPromises.framework
+GoogleDataTransport.framework
+GoogleToolboxForMac.framework
+GoogleUtilities.framework
+GTMSessionFetcher.framework
+nanopb.framework
+SSZipArchive.framework

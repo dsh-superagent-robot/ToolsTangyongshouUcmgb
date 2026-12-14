@@ -1,0 +1,9 @@
+pod --version: 1.17.0
+xcodegen --version: Version: 2.46.0
+xcodebuild: Xcode 27.1 Build version 27A9275 
+--- pod install ---
+Analyzing dependencies
+Downloading dependencies
+Generating Pods project
+Integrating client project
+Pod installation complete! There are 2 dependencies from the Podfile and 12 total pods installed.

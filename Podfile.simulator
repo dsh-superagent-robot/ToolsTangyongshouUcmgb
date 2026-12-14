@@ -1,0 +1,16 @@
+# 模拟器验证用 Podfile：MLKit 8.0.0 仅提供 x86_64 模拟器切片，Apple Silicon 模拟器无法链接；
+# 交付构建使用 Podfile.full（含 GoogleMLKit/Translate 与 AliyunOSSiOS）。
+platform :ios, '16.0'
+use_frameworks!
+target 'ToolsTangyongshouUcmgb' do
+  pod 'AliyunOSSiOS'
+end
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0'
+      config.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'NO'
+      config.build_settings['CODE_SIGNING_ALLOWED'] = 'NO'
+    end
+  end
+end

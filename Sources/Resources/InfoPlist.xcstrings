@@ -1,0 +1,12 @@
+{
+  "sourceLanguage" : "zh-Hans",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Doc Scanner" } },
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "文档扫描" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

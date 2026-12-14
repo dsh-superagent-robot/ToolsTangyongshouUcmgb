@@ -1,51 +1,90 @@
-# Xcodegen 示例配置（带注释）
-# 说明：所有 `{...}` 占位符必须替换为项目实际值
-# 路径说明：`ToolsTangyongshouUcmgb` 为项目根目录下的源码目录名；`ToolsTangyongshouUcmgb/Info.plist` 为相对项目根目录的文件路径（建议直接用 `ToolsTangyongshouUcmgb/Info.plist`）
-name: ToolsTangyongshouUcmgb # 工程名称
-
+name: ToolsTangyongshouUcmgb
 options:
-  bundleIdPrefix: com.scanner.merge # Bundle ID 前缀，最终与 PRODUCT_BUNDLE_IDENTIFIER 组合
+  bundleIdPrefix: com.scanner.merge
   deploymentTarget:
-    iOS: "16.0" # 最低系统版本
-  xcodeVersion: "15.0" # 建议使用的 Xcode 版本
-  generateEmptyDirectories: true
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: false
+  createIntermediateGroups: true
 
 settings:
   base:
-    PRODUCT_BUNDLE_IDENTIFIER: com.scanner.merge.drift # 应用 Bundle ID（可用 com.scanner.merge.drift 模板）
-    VERSIONING_SYSTEM: "apple-generic" # 版本控制系统
-    INFOPLIST_KEY_CFBundleVersion: "$(CURRENT_PROJECT_VERSION)" # 构建版本写入 Info.plist
-    CURRENT_PROJECT_VERSION: "1" # 构建号
-    MARKETING_VERSION: "1.0.0" # 版本号
-    SWIFT_VERSION: "5.9" # Swift 版本
-    ASSETCATALOG_COMPILER_APPICON_NAME: "AppIcon" # AppIcon 资产组名称
-
-# Target 定义
-# 可以按需添加多个 targets
+    PRODUCT_BUNDLE_IDENTIFIER: com.scanner.merge.drift
+    VERSIONING_SYSTEM: "apple-generic"
+    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "1.0.0"
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: false
 
 targets:
   ToolsTangyongshouUcmgb:
-    type: application # target 类型
-    platform: iOS # 平台
+    type: application
+    platform: iOS
     sources:
-      - path: ToolsTangyongshouUcmgb # 源码目录
+      - path: Sources
         excludes:
-          - "**/.DS_Store" # 排除系统文件
+          - "**/.DS_Store"
     settings:
       base:
-        INFOPLIST_FILE: ToolsTangyongshouUcmgb/Info.plist # Info.plist 路径
-        PRODUCT_NAME: "$(TARGET_NAME)" # 产品名称
-        TARGETED_DEVICE_FAMILY: "1" # 固定仅支持 iPhone；禁止改成 2 或 1,2
+        INFOPLIST_FILE: Sources/Resources/Info.plist
+        PRODUCT_NAME: "ToolsTangyongshouUcmgb"
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_EMIT_LOC_STRINGS: false
+        CODE_SIGN_STYLE: Automatic
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/Resources/ToolsTangyongshouUcmgb-Bridging-Header.h
     info:
-      path: ToolsTangyongshouUcmgb/Info.plist # Info.plist 路径（与上面保持一致）
+      path: Sources/Resources/Info.plist
       properties:
         CFBundleDisplayName: "文档扫描"
+        CFBundleName: "文档扫描"
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleDevelopmentRegion: "zh-Hans"
+        CFBundleLocalizations: ["zh-Hans", "en"]
         UILaunchScreen:
-          UIColorName: LaunchScreenBackground # 启动屏背景色资产
-        UIUserInterfaceStyle: Light # 强制浅色模式
+          UIColorName: LaunchScreenBackground
         UISupportedInterfaceOrientations:
-          - UIInterfaceOrientationPortrait # iPhone 竖屏
+          - UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
         NSAppTransportSecurity:
-          NSAllowsArbitraryLoads: true # 允许非 HTTPS（必须）
+          NSAllowsArbitraryLoads: true
+        NSCameraUsageDescription: "为了用相机扫描文档，请允许本应用访问相机。"
+        NSPhotoLibraryUsageDescription: "为了从相册导入或保存扫描件，请允许本应用访问相册。"
+        NSPhotoLibraryAddUsageDescription: "为了把扫描件保存到相册，请允许本应用添加照片。"
+        NSFaceIDUsageDescription: "使用面容 ID 保护你的文档。"
+
+  ToolsTangyongshouUcmgbUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    dependencies:
+      - target: ToolsTangyongshouUcmgb
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.scanner.merge.drift.uitests
+        TEST_TARGET_NAME: ToolsTangyongshouUcmgb
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: true
+        SWIFT_VERSION: "6.0"
+
+schemes:
+  ToolsTangyongshouUcmgb:
+    build:
+      targets:
+        ToolsTangyongshouUcmgb: all
+        ToolsTangyongshouUcmgbUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: false
+      targets:
+        - ToolsTangyongshouUcmgbUITests
